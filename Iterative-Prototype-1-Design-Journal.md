@@ -15,7 +15,20 @@ So the hypothesis I had for the original prototype was to add a sense of urgency
 
 # QUICK NOTES TAKEN DURING ITERATIVE PROTOTYPE 1
 
+- Add even more directions to help the player
+- Enjoyed the camera angle
+- Add a hidden ledge to the box for the jump
+- Potentially increase the timer because it might be to difficult
+- Add like a point light to show where the player should jump
+- Add checkpoints for increased time
+
 # REFLECTION ON RESULT OF ITERATIVE PROTOTYPE 1
+
+For my first iterative prototype, I got some interesting feedback. Most play-testers could not complete the first level because the time given was not enough. Therefore, one suggestion I would do is instead of having the information and controls on its own screen, making a main menu with an option to play the game, and a controls page. This would situate the player before actually feeling pressured.
+
+My hypothesis was mostly successful. I asked if players would play even if extremely frustrated, and they said they would because of the addictive sort of feeling they get. An example is when they make a specific jump it gives an adrenaline boost to the player. Therefore, when they lose they want to accomplish the level to feel some sort of satisfaction.
+
+For my next iteration, I plan on including the main menu, making areas of exploration more obvious, increasing the time by maybe 10 seconds, potentially playing around with the feature of checkpoints and increasing the time, and finally adding an additional level.
 
 # REFERENECES
 
