@@ -4,6 +4,8 @@ For iteration prototype 2, I included a main menu screen, a tutorial level, and 
 # DESIGN HYPOTHESIS
 My hypothesis for iteration 2 is if I introduce an introductory level with no pressure, and giving the player the freedom to test mechanics, will that make it easier for the player to succeed. The goal is not to confuse the player, but rather have them go into the game with an explorative/curious mindset. I also want the tutorial level to hammer in these basic mechanics, that way the rules will not have to be repeated constantly, and the player will simply know what controls to press for the given situation.
 
+I still find it quite difficult to estimate the difficulty of level creation, because my fear is making the level easy, which would then make the player bored and want to stop playing. 
+
 # QUICK NOTES TAKEN DURING ITERATIVE PROTOTYPE 2
 - Tutorial Level difficulty needs to be easier
 - Perhaps play with the shadow of the character
