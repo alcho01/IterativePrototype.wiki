@@ -1,7 +1,8 @@
 # WHAT I ADDDED FOR ITERATION 3
-For iteration 3, I added a script for certain levels to indicate the proper pathway and make it easier for the player to figure out where to go. I also added two more levels, with an attempt at adding a new sort of movement mechanic where the player uses a "swing" sort of movement to get across platforms.
+For iteration 3, I added a script for certain levels to indicate the proper pathway and make it easier for the player to figure out where to go. I also added two more levels, with an attempt at adding new bizarre level interactivity. At this point, I am focusing mostly on level creation and bug tweaks from previous levels.
 
 # DESIGN HYPOTHESIS
+For this week's iteration my design hypothesis will have to do more with visual aesthetics. Do the aesthetics keep the game engaging, do they invite the user to want to play the game. If this were a game on the marketplace would the aesthetics drive the user to click on it and see what the game is about? I modelled most of the assets in blender with the exception of a few (food items, stove, fridge). Another question I pose is do the levels represent the theme of food and kitchen/restaurant layouts? 
 
 # QUICK NOTES TAKEN DURING ITERATIVE PROTOTYPE 3
 
