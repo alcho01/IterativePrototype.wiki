@@ -4,6 +4,8 @@ For iteration 3, I added a script for certain levels to indicate the proper path
 # DESIGN HYPOTHESIS
 For this week's iteration my design hypothesis will have to do more with visual aesthetics. Do the aesthetics keep the game engaging, do they invite the user to want to play the game. If this were a game on the marketplace would the aesthetics drive the user to click on it and see what the game is about? I modelled most of the assets in blender with the exception of a few (food items, stove, fridge). Another question I pose is do the levels represent the theme of food and kitchen/restaurant layouts? 
 
+I also wanted to see if players would think "outside the box" and figure out that there may be faster solutions to completing levels. An example is for the fifth level, the "slide boxes" do not have to be pushed, the player can simply jump to the next platform without them. Therefore, I am looking to see if the players will utilize everything given to them or if they can find those loopholes.
+
 # QUICK NOTES TAKEN DURING ITERATIVE PROTOTYPE 3
 
 # REFLECTION ON RESULTS OF ITERATIVE PROTOTYPE 3
