@@ -7,7 +7,12 @@ For this week's iteration my design hypothesis will have to do more with visual 
 I also wanted to see if players would think "outside the box" and figure out that there may be faster solutions to completing levels. An example is for the fifth level, the "slide boxes" do not have to be pushed, the player can simply jump to the next platform without them. Therefore, I am looking to see if the players will utilize everything given to them or if they can find those loopholes.
 
 # QUICK NOTES TAKEN DURING ITERATIVE PROTOTYPE 3
+- Add buttons in the tutorial level
+- The third level, the box is very heavy and can frustrate the player
+- Enjoyed the aesthetics
+- 
 
 # REFLECTION ON RESULTS OF ITERATIVE PROTOTYPE 3
+My hypothesis for this week's iterative prototype was successful in the aesthetic department, but not successful. when thinking of creative ways to speed-run the maps. The players got the feeling of a kitchen atmosphere with the chef, the food, and the makeup of the overall level designs. They also appreciated the low poly look, and the simplicity of the assets. 
 
-# REFERENCES
+I think players utilize everything that is given to them, therefore, the creativity of trying to find a faster solution does not really come to mind.
