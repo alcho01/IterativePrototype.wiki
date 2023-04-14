@@ -16,3 +16,5 @@ I also wanted to see if players would think "outside the box" and figure out tha
 My hypothesis for this week's iterative prototype was successful in the aesthetic department, but not successful. when thinking of creative ways to speed-run the maps. The players got the feeling of a kitchen atmosphere with the chef, the food, and the makeup of the overall level designs. They also appreciated the low poly look, and the simplicity of the assets. 
 
 I think players utilize everything that is given to them, therefore, the creativity of trying to find a faster solution does not really come to mind.
+
+For the final week, I will play around with a few variables to perhaps facilitate the game, add a screen that returns the player back to the main menu when they finish the final level, and maybe include a level selector.
