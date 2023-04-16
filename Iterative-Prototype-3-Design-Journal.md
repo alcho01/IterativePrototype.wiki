@@ -10,7 +10,6 @@ I also wanted to see if players would think "outside the box" and figure out tha
 - Add buttons in the tutorial level
 - The third level, the box is very heavy and can frustrate the player
 - Enjoyed the aesthetics
-- 
 
 # REFLECTION ON RESULTS OF ITERATIVE PROTOTYPE 3
 My hypothesis for this week's iterative prototype was successful in the aesthetic department, but not successful. when thinking of creative ways to speed-run the maps. The players got the feeling of a kitchen atmosphere with the chef, the food, and the makeup of the overall level designs. They also appreciated the low poly look, and the simplicity of the assets. 
